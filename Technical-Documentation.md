@@ -64,5 +64,13 @@ An object of type Property, stores the information about the property name (shor
 
 An allocation is something like (country, year ---> population), so every allocation has a list of properties representing its left side, and another list representing its right side.
 
+**Chart**
+
+All information about available charts is stored in an RDF document. Every chart has a list of patterns. Every pattern consists of an allocation, but the allocations for charts are a different in a way that they do not reflect the names of the properties, but rather the levels of measurement.
+An example for a chart pattern is (Categorical, Ordinal ---> Quantitative).
+
+**DataSets**
+
+**Allocation Generator**
 
 ## 3. Data Structure
