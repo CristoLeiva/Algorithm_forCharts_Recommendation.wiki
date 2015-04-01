@@ -11,6 +11,42 @@ The main steps of the algorithm are described below. In our case, the user is tr
    |Germany| 56000000 | 1900 |
    |Italy| 32000000 | 1900 |
 
+2. Categorize properties
+
+   | Property | Data Type | Scale of Measurement |
+   |--------|--------|--------|
+   |Country| string| Categorical |
+   |Pop_count| Integer | Quantitative |
+   |Year| Integer | Ordinal |
+
+3. Generate and Validate Allocations
+
+   Year --> Pop_count .............................**Not Valid**, Not right-unique.
+
+
+   Year --> Country ..................................**Not Valid**, Not right-unique.
+
+
+   Year, country --> Pop_count ................**Valid**, right-unique and left-total.
+
+4. Match Valid Allocations with Chats
+
+   **Pie Chart:**
+
+   Categorical ---> Quantitative (**Not a Match**)
+
+   **Column Chart:**
+
+   Categorical, Ordinal ----> Quantitative (**Match**)
+
+5. Order Charts
+
+   The matching charts are ordered based on the number of covered attributes.
+
+6. Output the Result.
+
+   The user can choose one of three options to generate the output. RDF format, XML Format, and a normal text file.
+
 ## 2. Structure of the System
 ### Description of Classes
 ## 3. Data Structure
