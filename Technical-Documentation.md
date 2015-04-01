@@ -48,5 +48,21 @@ The main steps of the algorithm are described below. In our case, the user is tr
    The user can choose one of three options to generate the output. RDF format, XML Format, and a normal text file.
 
 ## 2. Structure of the System
+The simplified class diagram below shows the structure of the system. It follows the Model, View, Controller design pattern.
+
+![Chart Adviser Class Diagram ](http://i45.photobucket.com/albums/f91/renwar/classDiagram_zpsvluxd0zg.png)
+
+The Controller, AllocationGenerator, and OutputManager are responsible for updating the state of the model (Property, Allocation, Chart, DataSets). They Controller is also responsible for connection with its associated MainView, to change the presentation (eg, List properties in the RDF file, scroll down).
+ 
+
 ### Description of Classes
+**Property**
+
+An object of type Property, stores the information about the property name (short and long names), the property type (Integer, float, string,...) and the property value.
+
+**Allocation**
+
+An allocation is something like (country, year ---> population), so every allocation has a list of properties representing its left side, and another list representing its right side.
+
+
 ## 3. Data Structure
