@@ -46,22 +46,23 @@ In order to add a new value to the Dictionary, proceed to click the menu item /S
  
 ## Charts
 This software generates Charts recommendations from different properties of a Dataset. But, what charts are actually considered by the algorithm to perform this selection.  The answer is Google charts (check [here](https://developers.google.com/chart/interactive/docs/gallery)), must popular 9 charts are considered in the algorithm as follow: 
-*** Column chart**
-*** Bar chart**
-*** Pie chart**
-*** Donut chart**
-*** Line chart**
-*** Area chart**
-*** Scatter chart**
-*** Bubble chart**
-*** Geo chart**
+* Column chart
+* Bar chart
+* Pie chart
+* Donut chart
+* Line chart
+* Area chart
+* Scatter chart
+* Bubble chart
+* Geo chart
 
 More charts can be added to be considered by the algorithm, to do this please refer to the [technical documentation](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Technical-Documentation) section.
 
 ## System Requirements
 
 There is only 1 (one) system requirement in order to run ChartAdvisor independent of the Operative System, the following software most be installed: 
-* [java 7](https://java.com/en/download/). 
+
+* [Java SE 7 or newer version](https://java.com/en/download/). 
 
 For Linux OS, is important to remember to give administrator permissions to the JAR executable file as follow:
 1. Go to Terminal.
