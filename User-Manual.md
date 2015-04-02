@@ -65,7 +65,8 @@ There is only 1 (one) system requirement in order to run ChartAdvisor independen
 * [Java SE 7 or newer version](https://java.com/en/download/). 
 
 For Linux OS, is important to remember to give administrator permissions to the JAR executable file as follow:
-*1. Go to Terminal.
-*2. Go to ChartAdvisor directory. 
-*3. run command: sudo `chmod +x chartadvisor.jar`   
-*4. done!
+
+1. Go to Terminal.
+2. Go to ChartAdvisor directory. 
+3. run command: sudo `chmod +x chartadvisor.jar`   
+4. done!
