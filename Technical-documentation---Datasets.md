@@ -6,7 +6,7 @@ The Dataset Class handles all related to MODEL part of the Algorithm and is able
 The data sources and management of the data is supported in the FRAMEWORK APACHE JENA. (https://jena.apache.org/)
 which is a free and open source Java framework for building semantic web and Linked Data applications. The framework is composed of different APIs interacting together to process RDF data. 
 
-## FUNCTIONS IN DATASETS.
+## FUNCTIONS.
 
 ### create_model(String filename): 
 
