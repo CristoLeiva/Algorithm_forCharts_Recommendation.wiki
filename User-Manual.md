@@ -38,9 +38,33 @@ To get CharAdvisor go to the following link (here) on the GitHub account of the 
 
 ### How to add values to dictionary?
 
+The Dictionary is a very important element of CHartAdvisor, it is responsible of enhancing the quality of recommendations based on the number of property elements that it has. Refer to the [technical documentation](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Technical-Documentation) section is more information is needed. 
 
+In order to add a new value to the Dictionary, proceed to click the menu item /Settings/Dictionary. A window will appear with a list of values on the right and an input section on the left. Introduce the values that are going to represent this new element and then press "add" button. Is not possible to add duplicate elements. 
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/dictionary.gif) 
  
 ## Charts
-In order to start this tutorial first you must check the [Run Requirements](#run-requirements) section and verify if your computer has all required programs to run ChartAdvisor. Once this process is done, follow the next section to learn how to generate charts recommendations with this software.
+This software generates Charts recommendations from different properties of a Dataset. But, what charts are actually considered by the algorithm to perform this selection.  The answer is Google charts (check [here](https://developers.google.com/chart/interactive/docs/gallery)), must popular 9 charts are considered in the algorithm as follow: 
+*** Column chart**
+*** Bar chart**
+*** Pie chart**
+*** Donut chart**
+*** Line chart**
+*** Area chart**
+*** Scatter chart**
+*** Bubble chart**
+*** Geo chart**
+
+More charts can be added to be considered by the algorithm, to do this please refer to the [technical documentation](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Technical-Documentation) section.
 
 ## System Requirements
+
+There is only 1 (one) system requirement in order to run ChartAdvisor independent of the Operative System, the following software most be installed: 
+* [java 7](https://java.com/en/download/). 
+
+For Linux OS, is important to remember to give administrator permissions to the JAR executable file as follow:
+1. Go to Terminal.
+2. Go to ChartAdvisor directory. 
+3. run command: sudo `chmod +x chartadvisor.jar`   
+4. done!
