@@ -82,32 +82,75 @@ Methods:
 
 **generateAllocations**
 
-Parameters: Property[] properties, is a list of objects of type Property.
+Parameters: 
 
-Return Value: List<Allocation>, this list contains all possible valid allocations for the input properties.
+Property[] properties, is a list of objects of type Property.
 
-Process: The process splits the input array into two arrays (left and right), the size of the the left array increases from one to properties size -1. The different combinations are calculated for the arrays, then a list of different allocations is generated using these combinations.
+Return Value: 
+
+List<Allocation>, this list contains all possible valid allocations for the input properties.
+
+Process: 
+
+The process splits the input array into two arrays (left and right), the size of the the left array increases from one to properties size -1. The different combinations are calculated for the arrays, then a list of different allocations is generated using these combinations.
 Every allocation is checked for right-unique and left-total properties to make sure it is a valid allocation.
 The valid allocations are returned.
 
 **isLeftTotal**
 
-Parameters: Allocation alloc, the allocation to be validated.
+Parameters:
 
-            List<String[]> values, the different values for the attributes the allocation contains.
+Allocation alloc, the allocation to be validated.
 
-Return Value: True if it is left-total, False otherwise.
+List<String[]> values, the different values for the attributes the allocation contains.
 
-Process: The process checks if all values of the left side of the allocation, there is a non empty value in the right side.
+Return Value: 
+
+True if it is left-total, False otherwise.
+
+Process: 
+
+The process checks if all values of the left side of the allocation, there is a non empty value in the right side.
 
 **isRightUnique**
 
-Parameters: Allocation alloc, the allocation to be validated.
+Parameters: 
 
-            List<String[]> values, the different values for the attributes the allocation contains.
+Allocation alloc, the allocation to be validated.
 
-Return Value: True if it is right-unique, False otherwise.
+List<String[]> values, the different values for the attributes the allocation contains.
 
-Process: The process checks if two lists of values are equal in their left side, they should be equal also in their right side of the allocation.
+Return Value: 
+
+True if it is right-unique, False otherwise.
+
+Process: 
+
+The process checks if two lists of values are equal in their left side, they should be equal also in their right side of the allocation.
+
+**findCharts**
+
+Parameters: 
+
+Allocation alloc, the allocation to be search for compliant chart.
+
+Return Value: 
+
+List<String[]> that contains the charts names ordered by their accuracy.
+
+Process:
+
+The process starts by finding the level of measurement for the properties contained in the allocation. This is done using the help of a dictionary file (3.Data Structure). Having the levels of measurement ready, a search along all available charts to match the current levels of measurement allocation. Available charts are stored in an RDF file that contains their visualization patterns (3. Data Structure)
 
 ## 3. Data Structure
+
+**chart.rdf**
+This file contains all the information about the visualization abilities of each supported chart. The file is in RDF format. For every chart, it lists all the allocations that the chart is capable of visualizing. These allocations are written using their level of measurement.
+Below is a snapshot showing the representation of the Column Chart.
+
+![Column Chart in chart.rdf](http://i45.photobucket.com/albums/f91/renwar/columnChart_zpsvnh2xnba.jpg)
+
+**dictionary.rdf**
+
+The dictionary is the way to determine the level of measurement for the selected properties. The user can add to it when desired. The file stores the attribute name along with its type and level of measurement.
+Below is a snapshot showing the representation of the property
