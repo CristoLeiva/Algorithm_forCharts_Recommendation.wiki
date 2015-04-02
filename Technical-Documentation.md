@@ -79,7 +79,7 @@ Combinations is a helper class, it is responsible for generating combinations fo
 
 The AllocationGenerator is responsible for generation of all different combinations (allocations) for the selected properties. It is also responsible for the validation of the generated allocations.
 
-**Methods:**
+**FUNCTIONS:**
 
 **generateAllocations**
 
