@@ -1,13 +1,14 @@
 * [Tutorial](#tutorial)
     * [How to generate a recommendation?](#how-to-generate-recommendation)
-* [Installation Guide](#installation-guide)
+* [Run Requirements](#run-requirements)
 
 ## Tutorial
-Please follow the [installation guide](#installation-guide) in order to start running ChartAdvisor. 
+In order to start this tutorial first you must check the [Run Requirements](#run-requirements) and verify if your computer has all required programs to run ChartAdvisor. Once this process is done, follow the next section to lear how to generate charts recommendations with this software. 
 
-###How to generate a recommendation?
-![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/tet01.gif)
+### How to generate a recommendation?
+Lets start running ChartAdvisor.jar file (JAVA Executable), remember that the folder `/resource` must be in the same directory as the `.jar` executable file. 
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/runprogram.gif)
 
 
 
-## Installation Guide
+## Run Requirements
