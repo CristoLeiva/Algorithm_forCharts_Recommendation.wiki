@@ -8,15 +8,15 @@ which is a free and open source Java framework for building semantic web and Lin
 
 ### FUNCTIONS.
 
-** create_model(String filename):**
+**create_model(String filename):**
 
 Returns a model based in the file that is located in the parameter Filename.
  
-** load_model_file(Model model,String fileName,String format)**
+**load_model_file(Model model,String fileName,String format)**
 
 Loads in a file the model in certain format (TURLTE,RDF/XML,RDF/JSON...).
 
-** get_properties(Model model, int type_property)**
+**get_properties(Model model, int type_property)**
 
 Returns a list of arrays of strings with all the properties of the file.
  
