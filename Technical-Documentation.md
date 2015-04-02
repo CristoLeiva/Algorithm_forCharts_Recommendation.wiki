@@ -1,3 +1,8 @@
+* [The Algorithm](#1-the-algorithm)
+* [Structure of the System](#2-structure-of-the-system)
+    * [Description of Classes](#description-of-classes)
+* [Data Structure](#3-data-structure)
+
 ## 1. The Algorithm
 The algorithm is designed to suggest the best matching chart for the user input, the input is a set of selected properties from an RDF document. The algorithm will analyze the attributes and try to match as many attributes as possible to the set of charts that are configured (see, 3. Data Structure).
 The main steps of the algorithm are described below. In our case, the user is trying to visualize the population of countries ordered by years.
