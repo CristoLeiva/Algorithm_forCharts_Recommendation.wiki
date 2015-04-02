@@ -1,7 +1,7 @@
 
 # DATASETS Class.
 
-The Dataset Class handles all related to MODEL part of the Algorithm and is able to read the files, create models of the files, write the models in other formats and do SPARQL query in the data contained in the file.
+The Dataset Class handles all related to MODEL part of the Algorithm and is able to read the files, create models of the files, write the models in other formats and do SPARQL queries in the data contained in the file.
 
 The data sources and management of the data is supported in the FRAMEWORK APACHE JENA. (https://jena.apache.org/)
 which is a free and open source Java framework for building semantic web and Linked Data applications. The framework is composed of different APIs interacting together to process RDF data. 
