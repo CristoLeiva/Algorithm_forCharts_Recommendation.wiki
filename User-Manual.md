@@ -1,8 +1,8 @@
 * [System Overview](#system-overview)
 * [Tutorial](#tutorial)
     * [How to get ChartAdvisor?](#how-to-get-chartadvisor)
-    * [How to generate a recommendation?](#how-to-generate-recommendation)
-    * [How to add values to dictionary?](#how-to-add-values)
+    * [How to generate recommendations?](#how-to-generate-recommendations)
+    * [How to add values to dictionary?](#how-to-add-values-to-dictionary)
 * [Charts](#charts)
 * [System Requirements](#system-requirements)
 
