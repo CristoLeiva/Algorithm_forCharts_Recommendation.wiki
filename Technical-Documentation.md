@@ -146,6 +146,7 @@ The process starts by finding the level of measurement for the properties contai
 ## 3. Data Structure
 
 **chart.rdf**
+
 This file contains all the information about the visualization abilities of each supported chart. The file is in RDF format. For every chart, it lists all the allocations that the chart is capable of visualizing. These allocations are written using their level of measurement.
 Below is a snapshot showing the representation of the Column Chart.
 
