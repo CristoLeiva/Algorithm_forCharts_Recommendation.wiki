@@ -71,6 +71,43 @@ An example for a chart pattern is (Categorical, Ordinal ---> Quantitative).
 
 **DataSets**
 
-**Allocation Generator**
+**Combinations**
+
+Combinations is a helper class, it is responsible for generating combinations for any given list of objects.
+
+**AllocationGenerator**
+
+The AllocationGenerator is responsible for generation of all different combinations (allocations) for the selected properties. It is also responsible for the validation of the generated allocations.
+Methods:
+
+**generateAllocations**
+
+Parameters: Property[] properties, is a list of objects of type Property.
+
+Return Value: List<Allocation>, this list contains all possible valid allocations for the input properties.
+
+Process: The process splits the input array into two arrays (left and right), the size of the the left array increases from one to properties size -1. The different combinations are calculated for the arrays, then a list of different allocations is generated using these combinations.
+Every allocation is checked for right-unique and left-total properties to make sure it is a valid allocation.
+The valid allocations are returned.
+
+**isLeftTotal**
+
+Parameters: Allocation alloc, the allocation to be validated.
+
+            List<String[]> values, the different values for the attributes the allocation contains.
+
+Return Value: True if it is left-total, False otherwise.
+
+Process: The process checks if all values of the left side of the allocation, there is a non empty value in the right side.
+
+**isRightUnique**
+
+Parameters: Allocation alloc, the allocation to be validated.
+
+            List<String[]> values, the different values for the attributes the allocation contains.
+
+Return Value: True if it is right-unique, False otherwise.
+
+Process: The process checks if two lists of values are equal in their left side, they should be equal also in their right side of the allocation.
 
 ## 3. Data Structure
