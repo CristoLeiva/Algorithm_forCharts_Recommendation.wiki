@@ -17,7 +17,7 @@ To get CharAdvisor go to the following link (here) on the GitHub account of the 
 
 ![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/downloadprogram.gif)
 
-### How to generate a recommendation?
+### How to generate recommendations?
 **Step 1:** Lets start running ChartAdvisor.jar file (JAVA Executable), remember that the folder `/resource` must be in the same directory as the `.jar` executable file. After running the file, ChartAdvisor's graphic interface will show up. 
 
 ![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/runprogram.gif)
