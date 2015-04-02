@@ -180,6 +180,8 @@ Below is a snapshot showing the representation of the Column Chart.
 
 ![Column Chart in chart.rdf](http://i45.photobucket.com/albums/f91/renwar/columnChart_zpsvnh2xnba.jpg)
 
+The current supported charts are Column chart, Bar chart, Pie chart, Donut chart, Line chart, Area chart, Scatter chart, Bubble chart, and Geo chart.
+
 **dictionary.rdf**
 
 The dictionary is the way to determine the level of measurement for the selected properties. The user can add to it when desired. The file stores the attribute name along with its type and level of measurement.
