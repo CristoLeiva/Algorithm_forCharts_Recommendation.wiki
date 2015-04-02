@@ -23,7 +23,7 @@ To get CharAdvisor go to the following link (here) on the GitHub account of the 
 
 **Step 2:** Proceed to click in button "Open" from the main screen or select the menu item "File/Open" in the MenuBar. A file selector window will appear, proceed to select the input .rdf file. Remember that this software ONLY ACCEPTS .rdf file formats as input, any other format will be rejected and an error will be shown. Moreover, continue to open the file. Therefore, all properties included in selected input will appear o the list of checkbox properties (main screen). 
 
-![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/openfil.gif)  
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/user_manual/openfile.gif)  
 
 **Step 3:** Select the properties you want to consider for processing and generated the recommendation list of charts. NOTE: To ensure the correct functionality of the software and its recommendation algorithm, select no more than 4 properties and no less that 2. In case that the selection of properties is not satisfactory for a correct and accured list generation, a warning will be shown on screen.  
 
