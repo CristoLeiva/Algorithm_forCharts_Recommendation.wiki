@@ -153,4 +153,6 @@ Below is a snapshot showing the representation of the Column Chart.
 **dictionary.rdf**
 
 The dictionary is the way to determine the level of measurement for the selected properties. The user can add to it when desired. The file stores the attribute name along with its type and level of measurement.
-Below is a snapshot showing the representation of the property
+Below is a snapshot showing the representation of the property year when treated as an integer.
+
+![Property Year of Type Integer in dictionary.rdf](http://i45.photobucket.com/albums/f91/renwar/Screenshot%20from%202015-04-02%20023502_zpsunxsf35p.jpg)
