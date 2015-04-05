@@ -66,9 +66,10 @@ In this testing process 3 (three) additional chart recommendation methods were u
 This section is about the resulting chart recommendations using previews methods and a comparative analysis of theses results with ChartAdvisor output. Here are the charts considered for this analysis ([charts](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/User-Manual#charts)) and [here](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Testing-Results#input-criteria), the input data. 
 
 ### Gold Standard:
-
-| Tables         2222          | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| input 1      |
+|:-------------:|
+| rank        | chart        |
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+| zebra stripes | are neat      | 
