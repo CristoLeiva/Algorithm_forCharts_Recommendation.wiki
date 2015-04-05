@@ -13,7 +13,7 @@ In order to test the effectiveness of the recommendation algorithm under the hoo
 ### Input Criteria
 To consider different test scenarios in ChartAdvisor, 5 (five) diverse input data (data-sets, properties datatype and levels of measurement) were used in the test.  
 
-1. INPUT: fertilityRates.rdf (download here), Selected properties: ID, Population, Region, FertilityRate, LifeExpectancy. 
+**1.** Input data: fertilityRates.rdf (download here), Selected properties: ID, Population, Region, FertilityRate, LifeExpectancy. 
 
    | ID | Population | Region | FertilityRate | LifeExpectancy |
    |--------|--------|--------| --------| --------|
@@ -22,11 +22,31 @@ To consider different test scenarios in ChartAdvisor, 5 (five) diverse input dat
    |DNK| 5523095 | Europe | 1.84 | 78.6 |
    |...| ... | ... | ... | ... |
 
-2. INPUT: fertilityRates.rdf (download here), Selected properties: ID, Population, Region, FertilityRate, LifeExpectancy. 
+**2.** Input data: The second input data tested is a variation of the properties selected from previews file fertilityRates.rdf, in this case only the properties ID and Population were considered. 
 
-   | ID | Population | Region | FertilityRate | LifeExpectancy |
-   |--------|--------|--------| --------| --------|
-   |DEU| 81902307 | Europe | 1.36 | 79.84 |
-   |CAN| 33739900 | North America | 1.67 | 80.66 |
-   |DNK| 5523095 | Europe | 1.84 | 78.6 |
-   |...| ... | ... | ... | ... |
+**3.** Input data: geodata.rdf (download here), Selected properties: NameShort, PopulationYear, PopulationTotal. 
+
+   | NameShort | PopulationYear | PopulationTotal | 
+   |--------|--------|--------| 
+   |Botswana| 2010 | 2007.0 |
+   |Croatia| 2010 | 4403.0 | 
+   |Ethiopia| 2010 | 82950.0 | 
+   |...| ... | ... | 
+
+**4.** Input data: Newspaper-Articles-Analysis.ttl (download here), Selected properties: label, nrPages. 
+
+   | label | nrPages | 
+   |--------|--------|
+   |NPA1| 5 | 
+   |NPA6| 12 | 
+   |...| ... | 
+
+**5.** Input data: Water-Quality-Analysis.ttl (download here), Selected properties: valuePre, month. 
+
+   | valuePre | month | 
+   |--------|--------|
+   |0.117| 1 | 
+   |0.191| 2 | 
+   |-0.999| 7 | 
+   |...| ... | 
+
