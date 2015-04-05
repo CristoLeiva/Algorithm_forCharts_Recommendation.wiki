@@ -13,7 +13,7 @@ In order to test the effectiveness of the recommendation algorithm under the hoo
 ### Input Criteria
 To consider different test scenarios in ChartAdvisor, 5 (five) diverse input data (data-sets, properties datatype and levels of measurement) were used in the test.  
 
-**1.** Input data: fertilityRates.rdf (download here), Selected properties: ID, Population, Region, FertilityRate, LifeExpectancy. 
+1. Input data: fertilityRates.rdf (download here), Selected properties: ID, Population, Region, FertilityRate, LifeExpectancy. 
 
    | ID | Population | Region | FertilityRate | LifeExpectancy |
    |--------|--------|--------| --------| --------|
@@ -22,9 +22,9 @@ To consider different test scenarios in ChartAdvisor, 5 (five) diverse input dat
    |DNK| 5523095 | Europe | 1.84 | 78.6 |
    |...| ... | ... | ... | ... |
 
-**2.** Input data: The second input data tested is a variation of the properties selected from previews file fertilityRates.rdf, in this case only the properties ID and Population were considered. 
+2. Input data: The second input data tested is a variation of the properties selected from previews file fertilityRates.rdf, in this case only the properties ID and Population were considered. 
 
-**3.** Input data: geodata.rdf (download here), Selected properties: NameShort, PopulationYear, PopulationTotal. 
+3. Input data: geodata.rdf (download here), Selected properties: NameShort, PopulationYear, PopulationTotal. 
 
    | NameShort | PopulationYear | PopulationTotal | 
    |--------|--------|--------| 
@@ -33,7 +33,7 @@ To consider different test scenarios in ChartAdvisor, 5 (five) diverse input dat
    |Ethiopia| 2010 | 82950.0 | 
    |...| ... | ... | 
 
-**4.** Input data: Newspaper-Articles-Analysis.ttl (download here), Selected properties: label, nrPages. 
+4. Input data: Newspaper-Articles-Analysis.ttl (download here), Selected properties: label, nrPages. 
 
    | label | nrPages | 
    |--------|--------|
@@ -41,7 +41,7 @@ To consider different test scenarios in ChartAdvisor, 5 (five) diverse input dat
    |NPA6| 12 | 
    |...| ... | 
 
-**5.** Input data: Water-Quality-Analysis.ttl (download here), Selected properties: valuePre, month. 
+5. Input data: Water-Quality-Analysis.ttl (download here), Selected properties: valuePre, month. 
 
    | valuePre | month | 
    |--------|--------|
