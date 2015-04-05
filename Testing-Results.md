@@ -67,7 +67,7 @@ This section is about the resulting chart recommendations using previews methods
 
 ### Gold Standard:
 
-| Tables        | Are           | Cool  |
+| Tables                  | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
