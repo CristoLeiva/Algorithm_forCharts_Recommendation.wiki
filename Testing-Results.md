@@ -1,11 +1,12 @@
 * [Test Overview](#test-overview)
     * [Input Criteria](#input-criteria)
-* [Tutorial](#tutorial)
-    * [How to get ChartAdvisor?](#how-to-get-chartadvisor)
-    * [How to generate recommendations?](#how-to-generate-recommendations)
-    * [How to add values to dictionary?](#how-to-add-values-to-dictionary)
-* [Charts](#charts)
-* [System Requirements](#system-requirements)
+    * [Recommendation Methods](#recommendation-methods)
+* [Test Results](#test-results)   
+    * [Gold Standard](#gold-standard)
+    * [Random Selection](#random-selection)
+    * [Excel Recommendation](#gold-standard)
+    * [ChartAdvisor Results](#chartadvisor-results)
+* [Unit Test](#unit-test)   
 
 ## Test Overview
 In order to test the effectiveness of the recommendation algorithm under the hood of ChartAdvisor, different input selections were performed resulting in a variety of recommendation lists. Moreover, results were compared with recommendations from other tools such as [Microsoft Excel 2013 Chart Recommendation Tool](https://support.office.com/en-gb/article/Create-a-chart-387f3d53-c182-426b-89af-161322ef593f) and also considering the results of a random recommendation. In the following sections more details are given:
@@ -50,3 +51,13 @@ To consider different test scenarios in ChartAdvisor, 5 (five) diverse input dat
    |-0.999| 7 | 
    |...| ... | 
 
+### Recommendation Methods
+In this testing process 3 (three) additional chart recommendation methods were used along with ChartAdvisor output. Description of methods: 
+
+1. Gold Standard: These chart recommendations represent the baseline of our test analysis and is considered the most accured result, every other recommendation was compared with the Gold Standard. To create this recommendation each team member (ChartAdvisor developers) selected (base on personal criteria) a proper list of charts for each input data. The average result of all members selections is being taken as the Gold Standard. 
+
+2. Random Selection: Under this method all charts all selected randomly, this is a very general standard procedure to test the effectiveness of our generated results.   
+
+3. Excel Recommendation: Using [Microsoft Excel 2013 Chart Recommendation Tool](https://support.office.com/en-gb/article/Create-a-chart-387f3d53-c182-426b-89af-161322ef593f) all input data was tested. This tool provides many types of charts that are not included in ChartAdvisor algorithm, for this test only available charts were considered. 
+
+![add](http://www.k2e.com/images/stories/articles/newsletter/2013_08/TIP_2_Figure_2.jpg) 
