@@ -66,69 +66,9 @@ In this testing process 3 (three) additional chart recommendation methods were u
 This section is about the resulting chart recommendations using previews methods and a comparative analysis of theses results with ChartAdvisor output. Here are the charts considered for this analysis ([charts](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/User-Manual#charts)) and [here](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Testing-Results#input-criteria), the input data. 
 
 ### Gold Standard:
-{| class="wikitable"
-! colspan="2" style="text-align: center; font-weight: bold;" | Input 01
-! 
-! 
-! 
-! 
-! 
-! 
-! 
-! 
-|-
-| style="text-align: center; font-weight: bold;" | Rank
-| style="text-align: center; font-weight: bold;" | Chart
-| 1
-| 2
-| 3
-| 4
-| 56
-| 6
-| 7
-| 
-|-
-| 1
-| Bubble
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|-
-| 2
-| Column
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|-
-| 3
-| Bar
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|-
-| 4
-| Point
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|}
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/goldresult.png)
+
+### Gold Standard:
+
+![add](http://www.k2e.com/images/stories/articles/newsletter/2013_08/TIP_2_Figure_2.jpg)
