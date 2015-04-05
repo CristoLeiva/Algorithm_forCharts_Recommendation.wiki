@@ -65,10 +65,19 @@ In this testing process 3 (three) additional chart recommendation methods were u
 ## Test Results
 This section is about the resulting chart recommendations using previews methods and a comparative analysis of theses results with ChartAdvisor output. Here are the charts considered for this analysis ([charts](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/User-Manual#charts)) and [here](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/Testing-Results#input-criteria), the input data. 
 
-### Gold Standard:
+### Gold Standard
 
 ![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/goldresult.png)
 
-### Gold Standard:
+### Random Selection
 
-![add](http://www.k2e.com/images/stories/articles/newsletter/2013_08/TIP_2_Figure_2.jpg)
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/randomresult.png)
+
+### Excel Recommendation
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/excelresult.png)
+
+### ChartAdvisor Results
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/chartadvresult.png)
+
