@@ -67,9 +67,8 @@ This section is about the resulting chart recommendations using previews methods
 
 ### Gold Standard:
 
-   | valuePre | valuePre |
-   |----------|----------|
-   |0.117| 1 | 0.117| 1 |
-   |0.191| 2 | 0.117| 1 |
-   |-0.999| 7 | 0.117| 1 |
-   |...| ... | ...| ... |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
