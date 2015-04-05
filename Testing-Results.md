@@ -67,3 +67,9 @@ This section is about the resulting chart recommendations using previews methods
 
 ### Gold Standard:
 
+   | valuePre | valuePre |
+   |----------|----------|
+   |0.117| 1 | 0.117| 1 |
+   |0.191| 2 | 0.117| 1 |
+   |-0.999| 7 | 0.117| 1 |
+   |...| ... | ...| ... |
