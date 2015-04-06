@@ -6,8 +6,7 @@
     * [Random Selection](#random-selection)
     * [Excel Recommendation](#gold-standard)
     * [ChartAdvisor Results](#chartadvisor-results)
-    * [Analysis](#Analysis)
-* [Unit Test](#unit-test)   
+    * [Analysis](#Analysis) 
 
 ## Test Overview
 In order to test the effectiveness of the chart recommendation algorithm under the hood of ChartAdvisor, different input selections were performed resulting in a variety of recommendation lists. Moreover, results were compared with recommendations from other tools such as [Microsoft Excel 2013 Chart Recommendation Tool](https://support.office.com/en-gb/article/Create-a-chart-387f3d53-c182-426b-89af-161322ef593f) and also considering the results of a random recommendation. Only charts mentioned in the [User Manual](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/wiki/User-Manual) section of this documentations are considered in testing results. In the following sections more details are given:
