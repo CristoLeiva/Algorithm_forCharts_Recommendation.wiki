@@ -6,6 +6,7 @@
     * [Random Selection](#random-selection)
     * [Excel Recommendation](#gold-standard)
     * [ChartAdvisor Results](#chartadvisor-results)
+    * [Analysis](#Analysis)
 * [Unit Test](#unit-test)   
 
 ## Test Overview
@@ -81,3 +82,11 @@ This section is about the resulting chart recommendations using previews methods
 
 ![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/chartadvresult.png)
 
+### Analysis
+Given previously presented results, we concluded the following information:  
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/analysis.png)
+
+As we can see, the accuracy of ChartAdvisor is very similar to MS Excel chart recommender, both with a 75% of accuracy. Meanwhile, random selection of charts is only 25% accurate meaning that the output of our tool is actually working and is throwing real recommendations. The following chart shows the performance of each tool for all 5 given data inputs:
+
+![add](https://github.com/CristoLeiva/Algorithm_forCharts_Recommendation/blob/master/wiki_resources/test/analysischart.png) 
